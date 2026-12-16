@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcacbac1_6338a027",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000142
+      },
+      "writtenOn": "2026-12-16T03:53:17Z",
+      "side": 1,
+      "message": "720 is verified on Q25, rest is untested\nHolding for now",
+      "revId": "5ad3bc109e2bc7614f67c6516562f918387c2004",
+      "serverId": "b7386340-edb3-408c-9cac-98e148952b30"
+    }
+  ]
+}
